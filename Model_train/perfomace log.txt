@@ -1,0 +1,18 @@
+ Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 3/3 2.0it/s 1.5s
+                   all         33         47      0.975      0.979      0.985      0.868
+            cell-phone         23         24       0.95      0.958      0.975      0.838
+                person         23         23          1          1      0.995      0.898
+Speed: 2.6ms preprocess, 24.4ms inference, 0.0ms loss, 1.5ms postprocess per image
+{
+    "model": "YOLOv8s",
+    "image_size": 960,
+    "precision": 0.9750955189293409,
+    "recall": 0.9791666666666667,
+    "mAP50": 0.9847820512820513,
+    "mAP50-95": 0.8680168483482096,
+    "per_class_AP": {
+        "cell-phone": 0.8383544526488004,
+        "person": 0.897679244047619
+    },
+    "inference_speed_ms": 24.400733939370237
+}
